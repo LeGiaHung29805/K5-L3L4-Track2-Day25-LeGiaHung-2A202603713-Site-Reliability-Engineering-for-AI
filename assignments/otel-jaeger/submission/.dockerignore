@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!requirements.txt
+!agent.py
+!weather.py
+!telemetry.py
